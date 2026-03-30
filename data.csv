@@ -1,0 +1,16 @@
+age,weight,height,income_lpa,smoker,city,occupation,insurance_premium_category
+25,65,175,8,no,Mumbai,Software Engineer,Medium
+45,90,170,15,yes,Delhi,Business Owner,High
+32,70,165,10,no,Bangalore,Teacher,Medium
+55,85,160,25,yes,Chennai,Senior Executive,High
+22,60,180,5,no,Hyderabad,Student,Low
+38,100,178,12,yes,Kolkata,Sales Manager,High
+60,75,172,20,no,Pune,Consultant,Medium
+29,68,168,7,no,Mumbai,Artist,Low
+41,82,175,18,yes,Delhi,Lawyer,High
+35,72,170,9,no,Bangalore,Developer,Medium
+50,95,165,30,yes,Mumbai,Director,High
+28,62,173,6,no,Hyderabad,Marketing,Low 
+47,88,170,22,yes,Chennai,Consultant,High 
+31,71,167,8,no,Pune,Manager,Medium
+24,66,177,5,no,Kolkata,Teacher,Low 
